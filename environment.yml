@@ -1,0 +1,31 @@
+name: dsmeta
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - pandas
+  - numpy
+  - scipy
+  - pyyaml
+  - tqdm
+  - rich
+  - requests
+  - r-base>=4.3
+  - r-data.table
+  - r-optparse
+  - r-ggplot2
+  - r-jsonlite
+  - r-yaml
+  - r-rmarkdown
+  - r-knitr
+  - pandoc
+  - bioconductor-geoquery
+  - bioconductor-limma
+  - bioconductor-fgsea
+  - bioconductor-biocparallel
+  - r-metafor
+  - r-robustrankaggreg
+  - pip:
+      - gseapy
